@@ -1,0 +1,222 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Hear the word and choose the first letter of the word",
+    "Q_sound": "./sound/frog.mp3",
+    "options": [
+      { "text": "F", "audio": "" },
+      { "text": "G", "audio": "" },
+      { "text": "A", "audio": "" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "Hear the word and choose the first letter of the word",
+    "Q_sound": "./sound/cat.mp3",
+    "options": [
+      { "text": "F", "audio": "" },
+      { "text": "C", "audio": "" },
+      { "text": "K", "audio": "" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "Hear the word and choose the first letter of the word",
+    "Q_sound": "./sound/fell.mp3",
+    "options": [
+      { "text": "C", "audio": "" },
+      { "text": "K", "audio": "" },
+      { "text": "F", "audio": "" }
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "Hear the word and choose the first letter of the word",
+    "Q_sound": "./sound/hello.mp3",
+    "options": [
+      { "text": "B", "audio": "" },
+      { "text": "I", "audio": "" },
+      { "text": "H", "audio": "" }
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "Hear the word and choose the first letter of the word",
+    "Q_sound": "./sound/leg.mp3",
+    "options": [
+      { "text": "L", "audio": "" },
+      { "text": "G", "audio": "" },
+      { "text": "A", "audio": "" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "Fill in the blank with the correct vowel: J_LLY ",
+    "Q_sound": "./sound/jelly.mp3",
+    "options": [
+      { "text": "E", "audio": "" },
+      { "text": "A", "audio": "" },
+      { "text": "U", "audio": "" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "Fill in the blank with the correct vowel: D_LL ",
+    "Q_sound": "./sound/dull.mp3",
+    "options": [
+      { "text": "A", "audio": "" },
+      { "text": "E", "audio": "" },
+      { "text": "U", "audio": "" }
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "Fill in the blank with the correct vowel: M_NGO ",
+    "Q_sound": "./sound/mango.mp3",
+    "options": [
+      { "text": "U", "audio": "" },
+      { "text": "E", "audio": "" },
+      { "text": "A", "audio": "" }
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "Fill in the blank with the correct vowel: _NT ",
+    "Q_sound": "./sound/ant.mp3",
+    "options": [
+      { "text": "E", "audio": "" },
+      { "text": "A", "audio": "" },
+      { "text": "I", "audio": "" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "Fill in the blank with the correct vowel: F_LL ",
+    "Q_sound": "./sound/fill.mp3",
+    "options": [
+      { "text": "I", "audio": "" },
+      { "text": "U", "audio": "" },
+      { "text": "E", "audio": "" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q11.",
+    "question": "Fill in the blank with the correct consonant: EG_ ",
+    "Q_sound": "./sound/egg.mp3",
+    "options": [
+      { "text": "B", "audio": "" },
+      { "text": "G", "audio": "" },
+      { "text": "J", "audio": "" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12.",
+    "question": "Fill in the blank with the correct consonant: _UT ",
+    "Q_sound": "./sound/cut.mp3",
+    "options": [
+      { "text": "C", "audio": "" },
+      { "text": "G", "audio": "" },
+      { "text": "F", "audio": "" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q13.",
+    "question": "Fill in the blank with the correct consonant: _AS ",
+    "Q_sound": "./sound/gas.mp3",
+    "options": [
+      { "text": "B", "audio": "" },
+      { "text": "G", "audio": "" },
+      { "text": "J", "audio": "" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q14.",
+    "question": "Fill in the blank with the correct consonant: _ULL ",
+    "Q_sound": "./sound/full.mp3",
+    "options": [
+      { "text": "F", "audio": "" },
+      { "text": "G", "audio": "" },
+      { "text": "D", "audio": "" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q15.",
+    "question": "Fill in the blank with the correct consonant: _ULL ",
+    "Q_sound": "./sound/dull.mp3",
+    "options": [
+      { "text": "F", "audio": "" },
+      { "text": "B", "audio": "" },
+      { "text": "D", "audio": "" }
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q16.",
+    "question": "Hear the sound of the letter and then choose the word starting with it",
+    "Q_sound": "./sound/g-sound.mp3",
+    "options": [
+      { "text": "Go", "audio": "./sound/go.mp3" },
+      { "text": "Jar", "audio": "./sound/jar.mp3" },
+      { "text": "Car", "audio": "./sound/car.mp3" }
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17.",
+    "question": "Hear the sound of the letter and then choose the word starting with it",
+    "Q_sound": "./sound/f-sound.mp3",
+    "options": [
+      { "text": "Ant", "audio": "./sound/ant.mp3" },
+      { "text": "Fell", "audio": "./sound/fell.mp3" },
+      { "text": "Jelly", "audio": "./sound/jelly.mp3" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q18.",
+    "question": "Hear the sound of the letter and then choose the word starting with it",
+    "Q_sound": "./sound/k-sound.mp3",
+    "options": [
+      { "text": "Ink", "audio": "./sound/ink.mp3" },
+      { "text": "Bing", "audio": "./sound/bing.mp3" },
+      { "text": "King", "audio": "./sound/king.mp3" }
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q19.",
+    "question": "Hear the sound of the letter and then choose the word starting with it",
+    "Q_sound": "./sound/h-sound.mp3",
+    "options": [
+      { "text": "Elf", "audio": "./sound/elf.mp3" },
+      { "text": "Help", "audio": "./sound/help.mp3" },
+      { "text": "Kid", "audio": "./sound/kid.mp3" }
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q20.",
+    "question": "Hear the sound of the letter and then choose the word starting with it",
+    "Q_sound": "./sound/u-sound.mp3",
+    "options": [
+      { "text": "Egg", "audio": "./sound/egg.mp3" },
+      { "text": "Ant", "audio": "./sound/ant.mp3" },
+      { "text": "Uncle", "audio": "./sound/uncle.mp3" }
+    ],
+    "correct": 2
+  }
+]
